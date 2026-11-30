@@ -726,6 +726,32 @@ main > :not(.section) {
   font-weight: var(--graisse-titre);
 }
 
+/* Courriel suivi du lien LinkedIn, en bas d'une carte */
+.carte > p:last-child:has(> .linkedin) {
+  margin-top: auto;
+  padding-top: var(--space-1);
+  font-weight: var(--graisse-titre);
+}
+
+/* Lien LinkedIn : « :linkedin[Profil LinkedIn]{href="…"} », icône au trait */
+.linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  margin-top: 0.35em;
+  font-weight: var(--graisse-normale);
+}
+
+.linkedin::before {
+  content: '';
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='18' height='18' rx='3'/%3E%3Cpath d='M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13a2.5 2.5 0 0 1 5 0v3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='18' height='18' rx='3'/%3E%3Cpath d='M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13a2.5 2.5 0 0 1 5 0v3.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
 /* Étiquette en tête de carte : « :etiquette[Diagnostic] » */
 .etiquette {
   display: block;

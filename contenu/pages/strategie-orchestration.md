@@ -29,7 +29,7 @@ Nous faisons de la planification stratégique une démarche collaborative et lé
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 43V6"/><path d="M12 8h24l-5 7 5 7H12"/></svg>
 
 ### Planification stratégique
-Poser les bons enjeux et bâtir un plan dans lequel l'équipe de direction se reconnaît.
+Poser les bons enjeux et bâtir un plan dans lequel toute l'organisation se reconnaît.
 
 [Découvrir](#planification-strategique)
 :::
@@ -38,7 +38,7 @@ Poser les bons enjeux et bâtir un plan dans lequel l'équipe de direction se re
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14h30M6 24h30M6 34h30"/><path d="M31 9l6 5-6 5M31 19l6 5-6 5M31 29l6 5-6 5"/></svg>
 
 ### Orchestration et alignement stratégique
-Relier chaque équipe au plan, arbitrer les priorités et suivre ce qui avance.
+Relier chaque équipe au plan, arbitrer les priorités et suivre l'avancement.
 
 [Découvrir](#orchestration-alignement)
 :::
@@ -54,22 +54,22 @@ Levier 1 · Planification stratégique
 
 Un plan stratégique échoue rarement par manque d'idées. Il échoue quand les enjeux sont mal posés, que les orientations restent vagues ou que l'équipe de direction ne s'y reconnaît pas.
 
-Nous faisons de l'exercice une démarche collaborative et légère : des constats partagés, des enjeux peu nombreux, puis des orientations, des objectifs et des indicateurs qui se tiennent.
+Nous faisons de l'exercice une démarche collaborative et légère : des constats partagés, des enjeux bien définis, et des orientations, objectifs et indicateurs qui mobilisent toute l'organisation.
 
 ::::cartes{.interventions}
 :::carte
 :etiquette[Introduction]
 
 ### Bilan de fin de cycle stratégique
-Votre plan arrive à échéance ? Un atelier de 2 à 3 heures avec l'équipe de direction pour mesurer ce qui a porté fruit et retenir les leçons pour le prochain cycle.
+Votre plan arrive à échéance ? Un atelier avec l'équipe de direction pour mesurer ce qui a porté fruit et retenir les leçons pour le prochain cycle.
 
-- Processus de planification et d'exécution
+- Processus de planification et d'orchestration stratégique
 - Dynamique collaborative de la direction
 - Outils de suivi utilisés
 :::
 
 :::carte
-:etiquette[Diagnostic]
+:etiquette[Actualisation]
 
 ### Actualisation du plan stratégique
 Votre plan est en vigueur, mais l'environnement a changé. Nous mesurons l'écart avec le contexte d'adoption, puis révisons le plan de façon ciblée, sans tout reprendre.
@@ -103,14 +103,14 @@ Levier 2 · Orchestration et alignement stratégique
 
 Une fois le plan adopté, le risque change de nature. Les plans d'unité se fragmentent, les initiatives s'accumulent, et quand tout est important et urgent, rien n'avance.
 
-Nous traçons le fil rouge entre le plan et le travail des équipes, puis nous installons la discipline pour le tenir : arbitrer, mesurer, réviser.
+Nous traçons le fil rouge entre le plan et le travail des équipes, et nous installons la discipline pour le réaliser : arbitrer, mesurer, réviser.
 
 ::::cartes{.interventions}
 :::carte
 :etiquette[Introduction]
 
 ### Atelier de priorisation stratégique
-Quand tout est important et urgent, rien n'avance. Un atelier de 2 à 3 heures pour arbitrer sur des critères partagés plutôt qu'à l'urgence.
+Quand tout est important et urgent, rien n'avance. Un atelier pour arbitrer proactivement sur des critères partagés plutôt que de réagir aux crises.
 
 - Méthodes de priorisation
 - Matrice de compromis
@@ -118,7 +118,7 @@ Quand tout est important et urgent, rien n'avance. Un atelier de 2 à 3 heures p
 :::
 
 :::carte
-:etiquette[Diagnostic]
+:etiquette[Alignement]
 
 ### Alignement et pilotage des objectifs stratégiques
 Les plans d'unité servent-ils réellement le plan stratégique ? Nous rendons visible le lien, ou son absence, entre chaque niveau de gestion et les orientations.

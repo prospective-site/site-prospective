@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
 import prefixeBase from './src/plugins/prefixe-base.mjs';
-import blocs, { imagesLegeres } from './src/plugins/blocs.mjs';
+import blocs, { imagesLegeres, mentionNouvelOnglet } from './src/plugins/blocs.mjs';
 
 // ─────────────────────────────────────────────────────────────
 //  ADRESSE DU SITE — les deux seules lignes à changer le jour où
@@ -28,7 +28,7 @@ export default defineConfig({
     processor: satteri({
       features: { directive: true },
       mdastPlugins: [blocs()],
-      hastPlugins: [prefixeBase(BASE), imagesLegeres()],
+      hastPlugins: [prefixeBase(BASE), imagesLegeres(), mentionNouvelOnglet()],
     }),
   },
 });

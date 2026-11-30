@@ -1,9 +1,8 @@
 ---
 titre: Notre démarche
-menu: Démarche
+menu: Approche
 description: Notre démarche en quatre étapes et notre promesse — Découvrir, Imaginer, Composer, Activer — du diagnostic à la mise en œuvre.
 ordre: 5
-groupe: Approche
 ---
 
 :::section{.ouverture}
@@ -15,7 +14,7 @@ Approche · Démarche
 
 # Une démarche ancrée dans votre réalité, *des résultats durables*
 
-Notre mission : aider votre organisation à relever les défis de la transformation, en alignant innovation organisationnelle et développement des talents.
+Notre mission : aider votre organisation à relever les défis d'aujourd'hui et de demain, en actionnant les leviers de la stratégie, de la transformation, et du leadership.
 
 :::::
 
@@ -122,7 +121,7 @@ Nous vous outillons pour que les changements tiennent, et nous nous retirons qua
 <svg class="illustration" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M14 172L76 84l24 32 30-58 58 114z"/><path d="M130 58V26l20 8-20 8"/><path d="M44 168c18-8 30-22 44-28s26-26 36-48" stroke-dasharray="3 7"/><path d="M76 84l-8 18 10-6 8 10M130 58l-9 20 11-5 7 9"/></svg>
 
 ### Expertise démontrée
-Des experts et formateurs comptant chacun plus de 20 ans d'expérience en planification stratégique, en développement organisationnel et en gestion du changement.
+Des conseillers et formateurs de grande expérience, qui ont accompli des mandats complexes auprès de nombreuses organisations.
 :::
 
 

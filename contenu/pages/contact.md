@@ -20,7 +20,7 @@ Sans engagement. Nous clarifions vos enjeux et vous disons franchement si, et co
 ::rendezvous[Choisir une plage horaire]
 
 :::::legende
-Le bouton ouvre notre calendrier de rendez-vous, hébergé par le service Calendly.
+Le bouton ouvre, dans un nouvel onglet, notre calendrier de rendez-vous, hébergé par le service Calendly.
 :::::
 :::
 
@@ -32,14 +32,16 @@ Le bouton ouvre notre calendrier de rendez-vous, hébergé par le service Calend
 ### Bruno Collet
 Changement organisationnel et leadership augmenté par l’IA
 
-[bruno.collet@prospective.management](mailto:bruno.collet@prospective.management)
+[bruno.collet@prospective.management](mailto:bruno.collet@prospective.management)\
+:linkedin[Profil LinkedIn]{href="https://www.linkedin.com/in/brunocollet/"}
 :::
 
 :::carte
 ### Nizar Chaari
 Changement organisationnel et alignement stratégique
 
-[nizar.chaari@prospective.management](mailto:nizar.chaari@prospective.management)
+[nizar.chaari@prospective.management](mailto:nizar.chaari@prospective.management)\
+:linkedin[Profil LinkedIn]{href="https://www.linkedin.com/in/nizar-chaari-ph-d-03562312b/"}
 :::
 ::::
 :::

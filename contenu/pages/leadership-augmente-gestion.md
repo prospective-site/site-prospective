@@ -14,7 +14,7 @@ Expertise · Leadership augmenté et gestion
 
 # Le métier de gestionnaire change. *Accompagnons-le.*
 
-On demande aux gestionnaires de piloter, de mobiliser et de transformer, souvent sans les y avoir préparés. Et l'IA déplace déjà une partie de leur valeur. Nous aidons les organisations à faire évoluer le rôle, les compétences et les pratiques de leurs gestionnaires.
+On demande aux gestionnaires de piloter, de mobiliser et de transformer, souvent sans les y avoir préparés. Et l'IA impacte plusieurs de leurs responsabilités. Nous aidons les organisations à faire évoluer le rôle, les compétences et les pratiques de leurs gestionnaires.
 :::::
 
 ![Une gestionnaire devant son ordinateur portable](/images/ambiance/leadership-ordinateur.webp)
@@ -22,14 +22,14 @@ On demande aux gestionnaires de piloter, de mobiliser et de transformer, souvent
 :::
 
 :::section{#leviers}
-## Deux leviers : le métier et la décision
+## Deux leviers : l'évolution du métier et l'utilisation de l'IA avec jugement
 
 ::::cartes{.deux .leviers}
 :::carte{.bleue}
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="3"/><path d="M18 14V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4"/><path d="M6 25h36"/><path d="M21 25v4h6v-4"/></svg>
 
 ### Métier de gestionnaire
-Clarifier ce qu'on attend des gestionnaires, de la stratégie à la gestion des talents, puis développer les compétences qui en découlent.
+Clarifier ce qu'on attend des gestionnaires, de la stratégie à la gestion des talents, et développer les compétences qui en découlent.
 
 [Découvrir](#metier-gestionnaire)
 :::
@@ -52,9 +52,9 @@ Levier 1 · Métier de gestionnaire
 
 ## Des gestionnaires préparés pour ce qu'on attend d'eux
 
-Trop de gestionnaires ou trop peu, des rôles mal définis d'un niveau à l'autre, des compétences pensées pour hier : le métier se transforme plus vite que les pratiques qui l'encadrent. Et l'IA modifie déjà chaque maillon de la gestion des talents, du recrutement à la relève.
+Trop de gestionnaires ou trop peu, des rôles mal définis d'un niveau à l'autre, des compétences pensées pour hier : le métier se transforme plus vite que les pratiques qui l'encadrent. Et l'IA apporte à la fois des opportunités et des défis majeurs.
 
-Cette transformation ne se pilote pas depuis les seules RH. Avec la direction, les gestionnaires et la fonction RH, nous redéfinissons ce qu'on attend des gestionnaires dans leurs quatre domaines de responsabilité : orienter, développer et évaluer, tenir la performance, faire adopter le changement.
+Cette transformation ne se pilote pas uniquement par les RH. Avec la direction, les gestionnaires et les professionnels RH, nous redéfinissons ce qu'on attend des gestionnaires dans leurs domaines de responsabilité.
 
 ::::cartes{.interventions}
 :::carte
@@ -76,14 +76,14 @@ Vos gestionnaires prennent-ils le recul que leur rôle exige, ou répondent-ils 
 
 - Recul stratégique et clarté des priorités
 - Développement et autonomie des équipes
-- Ce qui pousse vers une posture réactive
+- Styles et niveaux de leadership
 :::
 
 :::carte
 :etiquette[Mise en œuvre]
 
 ### Référentiel et parcours de développement
-Traduire le diagnostic en attentes claires, en compétences définies et en pratiques RH qui les soutiennent, puis accompagner les gestionnaires dans le changement.
+Traduire le diagnostic en attentes claires, en compétences définies et en pratiques RH qui les soutiennent, ensuite accompagner les gestionnaires dans le changement.
 
 - Référentiel de compétences du gestionnaire
 - Parcours de développement et coaching
@@ -103,14 +103,14 @@ Levier 2 · Leadership augmenté par l'IA
 
 Les gestionnaires doivent décider plus vite, avec plus d'information et dans plus d'incertitude. Ils utilisent déjà l'IA : la question n'est plus de savoir s'ils s'en serviront, mais comment.
 
-Bien utilisée, l'IA renforce le jugement. Mal utilisée, elle le fragilise. Nous aidons vos gestionnaires à savoir quand s'en servir, à repérer ses biais et à assumer leurs décisions, même dans l'incertitude.
+Bien utilisée, l'IA renforce le jugement. Mal utilisée, elle le fragilise. Nous aidons vos gestionnaires à savoir quand s'en servir, à repérer ses biais et à assumer leurs décisions.
 
 ::::cartes{.interventions}
 :::carte
 :etiquette[Introduction]
 
 ### Atelier « Décider autrement avec l'IA »
-Un atelier de 2 à 3 heures, en virtuel ou en présentiel, pour comprendre où l'IA crée réellement de la valeur dans vos décisions, et où elle n'en crée pas.
+Un atelier pour comprendre où l'IA crée réellement de la valeur dans vos décisions, et où elle n'en crée pas.
 
 - Usages décisionnels de l'IA
 - Limites et biais à connaître

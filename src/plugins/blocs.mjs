@@ -5,9 +5,15 @@
 //   ::rendezvous[Texte]    →  bouton vers le lien de prise de rendez-vous
 //   ::bouton[Texte]{href="/demarche/"}  →  bouton vers une page
 //   :etiquette[Diagnostic] →  étiquette en tête de carte
+//   :linkedin[Profil LinkedIn]{href="https://…"}  →  lien LinkedIn avec icône
+//
+// Les boutons de rendez-vous et les liens LinkedIn s'ouvrent dans un nouvel
+// onglet ; une mention « (nouvel onglet) » est ajoutée pour les lecteurs d'écran.
 //
 // Les classes possibles sont décrites dans le README.
 import { RENDEZVOUS } from '../reglages.mjs';
+
+const NOUVEL_ONGLET = { target: '_blank', rel: 'noopener' };
 
 const classes = (nom, attributs) =>
   [nom, ...(attributs?.class ?? '').split(/\s+/)].filter(Boolean);
@@ -26,19 +32,55 @@ export default function blocs() {
     },
     leafDirective(node, ctx) {
       if (node.name !== 'rendezvous' && node.name !== 'bouton') return;
-      const href = node.name === 'rendezvous' ? RENDEZVOUS : node.attributes?.href ?? '/';
+      const rendezvous = node.name === 'rendezvous';
+      const href = rendezvous ? RENDEZVOUS : node.attributes?.href ?? '/';
       ctx.setProperty(node, 'data', {
         hName: 'a',
-        hProperties: { href, className: classes('bouton', node.attributes) },
+        hProperties: {
+          href,
+          className: classes('bouton', node.attributes),
+          ...(rendezvous ? NOUVEL_ONGLET : {}),
+        },
       });
     },
     // :etiquette[Introduction] → petite étiquette en tête de carte
+    // :linkedin[Profil LinkedIn]{href="…"} → lien précédé de l'icône LinkedIn
     textDirective(node, ctx) {
+      if (node.name === 'linkedin') {
+        ctx.setProperty(node, 'data', {
+          hName: 'a',
+          hProperties: {
+            href: node.attributes?.href ?? '#',
+            className: classes('linkedin', node.attributes),
+            ...NOUVEL_ONGLET,
+          },
+        });
+        return;
+      }
       if (node.name !== 'etiquette') return;
       ctx.setProperty(node, 'data', {
         hName: 'span',
         hProperties: { className: classes('etiquette', node.attributes) },
       });
+    },
+  };
+}
+
+// Liens qui s'ouvrent dans un nouvel onglet : on le signale aux lecteurs d'écran.
+export function mentionNouvelOnglet() {
+  return {
+    name: 'mention-nouvel-onglet',
+    element: {
+      filter: ['a'],
+      visit(node, ctx) {
+        if (node.properties?.target !== '_blank') return;
+        ctx.appendChild(node, {
+          type: 'element',
+          tagName: 'span',
+          properties: { className: ['masque'] },
+          children: [{ type: 'text', value: ' (nouvel onglet)' }],
+        });
+      },
     },
   };
 }

@@ -81,9 +81,10 @@ const titreOnglet = accueil ? `${NOM} — ${titre}` : `${titre} | ${NOM}`;
           />
         </a>
 
-        <a class="bouton" href={RENDEZVOUS}>
+        <a class="bouton" href={RENDEZVOUS} target="_blank" rel="noopener">
           <span class="court">Rendez-vous</span>
           <span class="long">Planifier un rendez-vous</span>
+          <span class="masque"> (nouvel onglet)</span>
         </a>
 
         <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu">
@@ -189,7 +190,9 @@ const titreOnglet = accueil ? `${NOM} — ${titre}` : `${titre} | ${NOM}`;
               ))
             }
           </ul>
-          <a class="bouton" href={RENDEZVOUS}>Planifier un rendez-vous</a>
+          <a class="bouton" href={RENDEZVOUS} target="_blank" rel="noopener">
+            Planifier un rendez-vous<span class="masque"> (nouvel onglet)</span>
+          </a>
         </div>
       </div>
 
@@ -209,7 +212,7 @@ const titreOnglet = accueil ? `${NOM} — ${titre}` : `${titre} | ${NOM}`;
         menu?.classList.toggle('ouvert', !ouvert);
       });
 
-      // Sous-menus (« Expertises », « Approche ») sur ordinateur.
+      // Sous-menus (« Expertises ») sur ordinateur.
       const groupes = document.querySelectorAll<HTMLElement>('.groupe');
       const fermer = (sauf?: HTMLElement) =>
         groupes.forEach((g) => {

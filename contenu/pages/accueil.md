@@ -6,7 +6,7 @@ description: Prospective Management accompagne les dirigeants et les gestionnair
 :::section{.ouverture}
 # Transformer l’organisation. *Augmenter le leadership.*
 
-Nous aidons les dirigeants et leurs équipes à traduire leurs ambitions en stratégies actionnables, à bâtir des organisations qui évoluent en continu et à décider avec l’IA, sans perdre leur jugement.
+Nous aidons les dirigeants et leurs équipes à traduire leurs ambitions en stratégies actionnables, à bâtir des organisations qui évoluent en continu et à décider avec l’IA.
 
 ::::diaporama
 :::diapo
@@ -16,7 +16,7 @@ Stratégie et orchestration
 
 ## Une stratégie ne vaut que par ce qu’elle change
 
-Fixer un cap clair, puis orchestrer sa mise en œuvre jusqu’à ce que les équipes la portent au quotidien.
+Fixer un cap clair, ensuite orchestrer sa mise en œuvre jusqu’à ce que les équipes la portent au quotidien.
 
 ::bouton[Découvrir]{href="/strategie-orchestration/"}
 :::
@@ -28,7 +28,7 @@ Transformation organisationnelle
 
 ## Adapter l’organisation à ce que la stratégie exige
 
-Une structure au service de la stratégie, et des gestionnaires qui portent le changement jusqu’à ce qu’il tienne.
+Une structure au service de la stratégie, et des gestionnaires qui portent le changement jusqu’à ce qu’il soit durable.
 
 ::bouton[Découvrir]{href="/transformation-organisationnelle/"}
 :::
@@ -55,7 +55,7 @@ Faire évoluer le métier de gestionnaire, et l’aider à tirer parti de l’IA
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="16"/><circle cx="22" cy="26" r="9"/><circle cx="22" cy="26" r="2"/><path d="M22 26L38 10M32 10h6v6"/></svg>
 
 ### Stratégie et orchestration
-Trop de plans stratégiques s’arrêtent à leur adoption. Nous aidons à poser les bons enjeux, puis à relier chaque équipe au plan et à suivre ce qui avance.
+Trop de plans stratégiques s’arrêtent à leur adoption. Nous aidons à poser les bons enjeux, puis à relier chaque équipe au plan et à suivre son avancement.
 
 - [Planification stratégique](/strategie-orchestration/#planification-strategique)
 - [Orchestration et alignement stratégique](/strategie-orchestration/#orchestration-alignement)
@@ -75,7 +75,7 @@ Une nouvelle stratégie portée par une structure inchangée produit rarement de
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="17" r="7"/><path d="M6 42c0-8 6-13 14-13s14 5 14 13"/><path d="M38 5v10M33 10h10"/></svg>
 
 ### Leadership augmenté et gestion
-On demande aux gestionnaires de piloter, de mobiliser et de transformer, et l’IA déplace déjà une partie de leur valeur. Nous les préparons à ce qu’on attend d’eux.
+Nous préparons les leaders à ce que l'avenir attend d'eux: piloter, mobiliser et transformer, en s'aidant de l'IA avec discernement.
 
 - [Métier de gestionnaire](/leadership-augmente-gestion/#metier-gestionnaire)
 - [Leadership augmenté par l’IA](/leadership-augmente-gestion/#leadership-augmente)
@@ -131,7 +131,8 @@ Bruno Collet accompagne les organisations afin d’aligner stratégie, structure
 
 Formateur, conférencier et auteur, il collabore notamment avec l’Université de Sherbrooke, Les Affaires, l’Institut de leadership et l’Ordre des CRHA.
 
-[bruno.collet@prospective.management](mailto:bruno.collet@prospective.management)
+[bruno.collet@prospective.management](mailto:bruno.collet@prospective.management)\
+:linkedin[Profil LinkedIn]{href="https://www.linkedin.com/in/brunocollet/"}
 :::
 
 :::profil
@@ -149,7 +150,8 @@ Titulaire d’un doctorat en administration, Nizar Chaari enseigne à HEC Montr�
 
 Il accompagne les dirigeants dans la mise en œuvre de projets de transformation organisationnelle, et s’intéresse à l’impact de l’IA sur la chaîne de valeur RH et sur l’évolution des métiers.
 
-[nizar.chaari@prospective.management](mailto:nizar.chaari@prospective.management)
+[nizar.chaari@prospective.management](mailto:nizar.chaari@prospective.management)\
+:linkedin[Profil LinkedIn]{href="https://www.linkedin.com/in/nizar-chaari-ph-d-03562312b/"}
 :::
 ::::
 :::

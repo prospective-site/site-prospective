@@ -1,9 +1,6 @@
 ---
 titre: Nos outils
-menu: Outils
 description: Diagnostic éclair sur l'IA, tâches de gestion face à l'IA et chaîne de valeur RH — des outils pour situer votre organisation.
-ordre: 6
-groupe: Approche
 ---
 
 :::section{.ouverture}

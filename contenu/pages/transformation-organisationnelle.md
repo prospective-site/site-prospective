@@ -38,7 +38,7 @@ Une structure, des rôles et des processus au service de la stratégie.
 <svg class="pictogramme" viewBox="0 0 48 48" aria-hidden="true"><path d="M38 18A15 15 0 0 0 11 14"/><path d="M10 6v8h8"/><path d="M10 30a15 15 0 0 0 27 4"/><path d="M38 42v-8h-8"/></svg>
 
 ### Gestion du changement
-Anticiper les résistances et faire durer les nouvelles façons de faire.
+Anticiper les résistances et pérenniser les nouvelles façons de faire.
 
 [Découvrir](#gestion-changement)
 :::
@@ -54,13 +54,13 @@ Levier 1 · Design et développement organisationnel
 
 Trop de gestionnaires ou trop peu, des zones de responsabilité qui se chevauchent, des processus transversaux que personne ne possède : la structure finit par dicter la stratégie.
 
-Lors d'une révision, les décideurs limitent souvent leur réflexion à la pyramide hiérarchique. Nous élargissons les options, puis nous les comparons sur vos propres principes directeurs.
+Lors d'une révision, les décideurs limitent souvent leur réflexion à la pyramide hiérarchique. Nous élargissons les options en tenant compte de vos propres principes directeurs.
 
 ::::cartes{.interventions}
 :::carte
 :etiquette[Introduction]
 
-### Stratégie et structure : le test d'alignement
+### Stratégie et structure: le test d'alignement
 Votre structure sert-elle la stratégie adoptée ? Un atelier avec l'équipe de direction pour confronter vos orientations à l'organisation actuelle, chiffres à l'appui.
 
 - Exigences de la stratégie pour la structure
@@ -72,10 +72,10 @@ Votre structure sert-elle la stratégie adoptée ? Un atelier avec l'équipe de 
 :etiquette[Diagnostic]
 
 ### Diagnostic organisationnel ciblé
-Nous partons de vos défis et de vos ambitions, pas d'un modèle générique, pour une lecture objective de l'unité ou de l'enjeu qui vous préoccupe.
+Nous partons de vos défis et de vos ambitions, pour une lecture objective de l'enjeu qui vous préoccupe.
 
 - Entrevues, sondages et groupes de discussion
-- Zones grises dans les rôles
+- Analyse qualitative et quantitative
 - Leviers et défis priorisés
 :::
 
@@ -83,11 +83,11 @@ Nous partons de vos défis et de vos ambitions, pas d'un modèle générique, po
 :etiquette[Mise en œuvre]
 
 ### Scénarios de design organisationnel
-Trois ou quatre scénarios différenciés, comparés sur vos principes directeurs, puis la traduction concrète du scénario retenu, jusqu'aux ratios d'encadrement visés.
+Trois ou quatre scénarios différenciés, alignés avec votre mission, et la traduction concrète du scénario retenu.
 
-- Tableau d'aide à la décision
-- Ratios d'encadrement cibles
-- Zones de responsabilité et coordination
+- Avantages et défis de chaque scénario
+- Visualisation concrète de la structure cible
+- Discussion sur base d'un tableau d'aide à la décision
 :::
 ::::
 
@@ -99,22 +99,22 @@ Trois ou quatre scénarios différenciés, comparés sur vos principes directeur
 Levier 2 · Gestion du changement
 ::::
 
-## Un changement tient quand les gestionnaires le portent
+## Un changement tient quand l'organisation encourage les comportements visés
 
 Les résistances ne sont pas un accident : elles s'anticipent. Elles peuvent être psychologiques, liées à la charge de travail, au sens du changement ou aux capacités des équipes.
 
-Un même comportement peut avoir des causes personnelles, sociales ou structurelles. Agir sur la bonne cause change tout, et c'est le rôle des gestionnaires de le faire.
+Un même comportement peut avoir des causes personnelles ou structurelles, de volonté ou d'aptitude. Agir sur la bonne cause change tout, et c'est le rôle des gestionnaires de le faire.
 
 ::::cartes{.interventions}
 :::carte
 :etiquette[Introduction]
 
 ### Atelier « Gagner en influence en contexte de transformation »
-Pour les gestionnaires qui doivent faire avancer un changement sans en avoir toute l'autorité. Un atelier de 2 à 3 heures, outils concrets à l'appui.
+Pour les gestionnaires qui doivent faire avancer un changement sans en avoir toute l'autorité. Un atelier, outils concrets à l'appui.
 
-- Sources du pouvoir
-- Sociogramme et alliances
-- Influence sans autorité
+- Lecture politique de l'organisation
+- Relations et alliances
+- Stratégies d'influence
 :::
 
 :::carte
