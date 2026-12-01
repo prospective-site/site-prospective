@@ -5,18 +5,14 @@ import prefixeBase from './src/plugins/prefixe-base.mjs';
 import blocs, { imagesLegeres, mentionNouvelOnglet } from './src/plugins/blocs.mjs';
 
 // ─────────────────────────────────────────────────────────────
-//  ADRESSE DU SITE — les deux seules lignes à changer le jour où
-//  le site passera sur votre propre domaine.
-//
-//  Aujourd'hui (GitHub Pages) :
-//    https://prospective-site.github.io/site-prospective/
-//
-//  Plus tard (votre domaine), remplacez par par exemple :
-//    const SITE = 'https://www.votre-domaine.com';
-//    const BASE = '/';
+//  ADRESSE DU SITE — publié sur le domaine prospective.management
+//  (GitHub Pages, domaine personnalisé déclaré dans les réglages
+//  du dépôt). Si le site revenait un jour à l'adresse GitHub :
+//    const SITE = 'https://prospective-site.github.io';
+//    const BASE = '/site-prospective';
 // ─────────────────────────────────────────────────────────────
-const SITE = 'https://prospective-site.github.io';
-const BASE = '/site-prospective';
+const SITE = 'https://prospective.management';
+const BASE = '/';
 
 export default defineConfig({
   site: SITE,
