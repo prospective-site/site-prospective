@@ -28,7 +28,9 @@ Le bouton ouvre, dans un nouvel onglet, notre calendrier de rendez-vous, héberg
 ## Nous écrire
 
 ::::cartes{.deux}
-:::carte
+:::carte{.personne}
+![Portrait de Bruno Collet](/images/equipe/bruno-collet.webp)
+
 ### Bruno Collet
 Changement organisationnel et leadership augmenté par l’IA
 
@@ -36,7 +38,9 @@ Changement organisationnel et leadership augmenté par l’IA
 :linkedin[Profil LinkedIn]{href="https://www.linkedin.com/in/brunocollet/"}
 :::
 
-:::carte
+:::carte{.personne}
+![Portrait de Nizar Chaari](/images/equipe/nizar-chaari.webp)
+
 ### Nizar Chaari
 Changement organisationnel et alignement stratégique
 

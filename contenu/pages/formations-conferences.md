@@ -23,7 +23,7 @@ Des thèmes d'actualité offerts en formations et conférences, conçues et anim
 :::section{#catalogue}
 ## Explorez nos conférences et formations
 
-Choisissez une expertise, puis une formation ou une conférence pour en voir la description.
+Choisissez une expertise, ensuite une formation ou une conférence pour en voir la description.
 
 ::::catalogue
 :::colonne
@@ -216,7 +216,7 @@ Revoir son système de réunions : clarifier la finalité de chacune, distinguer
 :etiquette[Sensibiliser]
 
 ### Conférence de 1 h à 1 h 30
-Les constats, les enjeux et les leviers, pour lancer une réflexion ou donner un langage commun à un groupe.
+Les constats, les enjeux et les leviers, pour initier une réflexion ou donner un langage commun à un groupe.
 :::
 
 :::carte
@@ -249,7 +249,7 @@ Les participants travaillent sur leurs propres dossiers et repartent avec des pi
 :::section
 ## À qui s'adressent nos formations et conférences
 
-Aux conseils d'administration, aux cadres et dirigeants, aux gestionnaires et aux professionnels, dans tous les secteurs :
+Aux conseils d'administration, aux cadres et dirigeants, aux gestionnaires et aux professionnels, dans tous les secteurs.
 
 ::::secteurs
 :::secteur
@@ -306,7 +306,7 @@ Associations professionnelles et sectorielles
 :::
 
 :::section
-## Récentes formations et conférences publiques
+## Quelques formations et conférences récentes
 
 ::::references
 - **Leadership augmenté : les leaders ne seront pas remplacés par l'IA… mais par les leaders qui savent s'en servir** *Les Affaires, événement Ambitions · novembre 2026*
@@ -315,10 +315,10 @@ Associations professionnelles et sectorielles
 - **Planification stratégique en action** *Université de Sherbrooke · octobre 2026*
 - **Gagner en influence dans un contexte de transformation** *Ordre des CRHA · juin 2026*
 - **Leader augmenté : comment l'IA peut aider votre prise de décision** *Les Affaires · avril 2026*
-- **La discipline de la priorisation** *association des directeurs généraux des municipalités du Québec (ADGMQ) · mars 2026*
-- **Planification stratégique en action** *Manufacturiers et Exportateurs du Québec (MEQ) · octobre 2025*
+- **La discipline de la priorisation** *Association des directeurs généraux des municipalités du Québec (ADGMQ) · mars 2026*
+- **Planification stratégique en action** *Association des manufacturiers et exportateurs du Québec (AMEQ) · octobre 2025*
 - **Le leadership transformationnel pour guider vos équipes dans l'évolution du système de santé** *Centre universitaire de santé McGill · juin 2024*
-- **Transformation et changement : perspective d'avenir sur les formes d'emploi, les compétences et les styles de leadership** *Congrès RH · 2023*
+- **Transformation et changement : perspective d'avenir sur les formes d'emploi, les compétences et les styles de leadership** *Congrès RH · octobre 2023*
 ::::
 :::
 

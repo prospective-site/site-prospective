@@ -15,6 +15,20 @@ import { RENDEZVOUS } from '../reglages.mjs';
 
 const NOUVEL_ONGLET = { target: '_blank', rel: 'noopener' };
 
+// Texte brut d'un nœud et de ses enfants.
+const texte = (node) =>
+  node.value ?? (node.children ?? []).map(texte).join('');
+
+// « Mise en œuvre » → « mise-en-oeuvre »
+const slug = (chaine) =>
+  chaine
+    .toLowerCase()
+    .replace(/œ/g, 'oe')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
 const classes = (nom, attributs) =>
   [nom, ...(attributs?.class ?? '').split(/\s+/)].filter(Boolean);
 
@@ -58,9 +72,12 @@ export default function blocs() {
         return;
       }
       if (node.name !== 'etiquette') return;
+      // Le libellé donne le type (« Mise en œuvre » → type-mise-en-oeuvre),
+      // qui choisit l'icône affichée à droite (voir site.css).
+      const type = `type-${slug(texte(node))}`;
       ctx.setProperty(node, 'data', {
         hName: 'span',
-        hProperties: { className: classes('etiquette', node.attributes) },
+        hProperties: { className: [...classes('etiquette', node.attributes), type] },
       });
     },
   };
